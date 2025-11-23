@@ -38,9 +38,7 @@ Have an idea for a new feature? We'd love to hear it! Submit feature requests at
 ## Contact
 
 For general inquiries, you can reach us at:
-**support@fortyfiveapp.github.io**
-
-*(Note: This is a forwarding address - responses may take 1-2 business days)*
+**fortyfive@fastmail.com**
 
 ---
 
